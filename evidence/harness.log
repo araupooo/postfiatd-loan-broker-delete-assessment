@@ -1,0 +1,19 @@
+case=zero-broker-id result=temINVALID expected=temINVALID status=PASS
+case=broker-missing result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=not-owner result=tecNO_PERMISSION expected=tecNO_PERMISSION status=PASS
+case=loans-outstanding result=tecHAS_OBLIGATIONS expected=tecHAS_OBLIGATIONS status=PASS
+case=debt-remaining result=tecHAS_OBLIGATIONS expected=tecHAS_OBLIGATIONS status=PASS
+case=debt-dust-rounds-zero result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=cover-deep-frozen-owner result=tecFROZEN expected=tecFROZEN status=PASS
+case=cover-zero-frozen-ok result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=delete-clean result=tesSUCCESS expected=tesSUCCESS status=PASS
+case=account-deletion-broker-gone result=tecNO_ENTRY expected=tecNO_ENTRY status=PASS
+case=owner-count-release result=-2 expected=-2 status=PASS
+case=resource-exhaustion-1000-deletes result=1000 expected=1000 status=PASS
+case=resource-exhaustion-fee-bound result=50 expected=50 status=PASS
+case=manifest-report.md result=ab29afedda826cd36e7eaf9721084246bd33982c51517409392b251836e9671c expected=ab29afedda826cd36e7eaf9721084246bd33982c51517409392b251836e9671c status=PASS
+case=manifest-README.md result=f071e4da52d64c9628b8ddcfb61a8e0fe95232395096e3ad0b509e28896635ff expected=f071e4da52d64c9628b8ddcfb61a8e0fe95232395096e3ad0b509e28896635ff status=PASS
+case=manifest-tamper-detected result=True expected=True status=PASS
+manifest-tamper recorded=ab29afedda826cd36e7eaf9721084246bd33982c51517409392b251836e9671c actual=42af96440894b57420f63a24dd8cd59903ba9e85b58d02c8eb0d523666c91a06
+cases=16 passed=16
+harness=PASS
